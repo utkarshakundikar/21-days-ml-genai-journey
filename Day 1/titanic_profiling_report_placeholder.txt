@@ -1,0 +1,3 @@
+This placeholder file replaces the original Titanic profiling HTML report, which has been removed to anonymize personal identifiers while preserving project structure.
+
+
